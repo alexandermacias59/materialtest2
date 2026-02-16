@@ -4,7 +4,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatSidenavModule } from '@angular/material/sidenav';
 import { MatListModule } from '@angular/material/list';
 import { MatIconModule } from '@angular/material/icon';
-import { RouterOutlet } from "@angular/router";
+import { RouterLink, RouterOutlet } from "@angular/router";
 
 @Component({
   selector: 'app-main',
@@ -16,7 +16,8 @@ import { RouterOutlet } from "@angular/router";
     MatSidenavModule,
     MatListModule,
     MatIconModule,
-    RouterOutlet
+    RouterOutlet,
+    RouterLink
 ]
 })
 export class MainComponent {
